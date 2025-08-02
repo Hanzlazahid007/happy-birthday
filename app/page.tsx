@@ -11,7 +11,7 @@ export default function BirthdayPage() {
 
   useEffect(() => {
     // Show text after fireworks start (3 seconds)
-    const textTimer = setTimeout(() => setShowText(true), 300);
+    const textTimer = setTimeout(() => setShowText(true), 1000);
 
     // Show balloons after text appears (6 seconds)
     const balloonTimer = setTimeout(() => setShowBalloons(true), 6000);
